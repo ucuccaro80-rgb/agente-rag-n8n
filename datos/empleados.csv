@@ -1,0 +1,6 @@
+email,nombre,legajo,area,fecha_ingreso,antiguedad_anios,dias_vacaciones_disponibles,modalidad,supervisor_email
+tu-email-de-prueba@gmail.com,Empleado de Prueba,1001,Administración,2019-03-01,7,21,Híbrida,supervisor.admin@andinalogistica.com
+lucia.fernandez@andinalogistica.com,Lucía Fernández,1002,Finanzas,2022-08-15,4,14,Híbrida,supervisor.finanzas@andinalogistica.com
+martin.gomez@andinalogistica.com,Martín Gómez,1003,Depósito,2012-05-02,14,28,Presencial,supervisor.deposito@andinalogistica.com
+sofia.ruiz@andinalogistica.com,Sofía Ruiz,1004,Comercial,2025-06-10,1,7,Híbrida,supervisor.comercial@andinalogistica.com
+jorge.paz@andinalogistica.com,Jorge Paz,1005,Choferes,2003-11-20,23,35,Presencial,supervisor.flota@andinalogistica.com
